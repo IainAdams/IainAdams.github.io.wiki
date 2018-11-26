@@ -22,3 +22,5 @@ The first user to join an Organization gets assigned the Organization Administra
 Within an organisation, users can create Business Groups (or sub-organizations) which themselves can have business groups. Business Groups need to be activated by MuleSoft - they are not enabled by default.
 
 Business Groups can be assigned some or all of the vCores available to your organization (per environment) so that they can be used for CloudHub deployments for that Business Group.
+
+Allocating vCores to a business group makes those vCores available only to that business group, which makes them unavailable to the parent organization.
