@@ -1,0 +1,1 @@
+CloudHub Fabric requires a CloudHub Enterprise or Partner account.
