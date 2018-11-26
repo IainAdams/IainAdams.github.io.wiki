@@ -1,0 +1,2 @@
+## HTTP/HTTPS
+Use ${http.port} and ${https.port} to define the ports. CloudHub will automatically assign these to 80 and 443 respectively. For local development, add them to the properties file (mule-app.properties or similar).
