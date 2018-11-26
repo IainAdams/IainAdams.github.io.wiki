@@ -12,3 +12,7 @@ To create safely hidden application properties:
     `
 
 When used in combination with the Secure Property Placeholder, add the placeholder key in the secureProperties. This means that it can be entered at runtime through the cloudhub UI. Also, add the names of the secure properties themselves as this allows the values to be updated once deployed without having to create recrypted versions that need deploying again.
+
+## Batch
+
+When using CloudHub Fabric, Batch jobs only run on a single worker at a time, and cannot be distributed across multiple workers. If mule restarts in the same deployment, the status will persist and batch will continue processing. If the entire application is updated or redeploying while batch is running, the rest of the batch job will not continue. The main solution for persistent batch jobs in CloudHub is to use Cloud Object Store.
