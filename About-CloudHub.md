@@ -1,0 +1,1 @@
+With CloudHub fabric, you can create multiple workers running the same application. Cloudhub ensures these are deployed to different DataCenters. Requests are forwarded across the workers on a round-robin basis.
