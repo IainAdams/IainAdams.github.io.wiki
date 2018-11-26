@@ -1,0 +1,1 @@
+On the Mule worker, the CloudHub load balancer proxies port :80 to :8081 for HTTP and proxies port :443 to :8082 for HTTPS. You must use ${http.port} or ${https.port. See [[Application Considerations]].
