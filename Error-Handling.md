@@ -1,0 +1,2 @@
+## OnErrorContinue
+Executed when an error occurs in a flow. Subsequent processors in the flow (following the error) are NOT completed. However, if the on-error-continue is within a subflow (referenced from the parent), then the parent WILL continue.
