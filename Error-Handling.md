@@ -1,3 +1,6 @@
+## ErrorHandler scope
+Mule will execute the first OnErrorContinue or OnErrorPropagate scope whose condition evaluates to true; either a valid DataWeave expression (when attribute) or TYPE.  
+
 ## OnErrorContinue
 * At the end of the scope:
   * The rest of the flow that threw the error is NOT executed
