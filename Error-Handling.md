@@ -1,2 +1,10 @@
 ## OnErrorContinue
-Executed when an error occurs in a flow. Subsequent processors in the flow (following the error) are NOT completed. However, if the on-error-continue is within a subflow (referenced from the parent), then the parent WILL continue.
+* At the end of the scope:
+  * The rest of the flow that threw the error is NOT executed
+  * The event is passed up to the next level as if the flow had executed successfully.
+* HTTP listener returns an error response
+
+## OnErrorPropagate
+* At the end of the scope:
+  * The rest of the flow that threw the error is NOT executed
+  * The error is rethrown at the next level where it can be handled.
