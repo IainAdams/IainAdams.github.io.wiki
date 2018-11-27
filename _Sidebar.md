@@ -1,4 +1,4 @@
-* [[MuleSoft]]]
+* [[MuleSoft]]
   * [[Development]]
     * [[Error Handling]]
   * [[Anypoint Platform]]
