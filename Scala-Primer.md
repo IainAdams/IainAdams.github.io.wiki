@@ -14,3 +14,6 @@ or... Anonymous functions
 
 Parameters can be any type or a function.
 
+## Classes
+    Syntax: class nameOfTheClass([list of parameters]){ body of the class }
+
