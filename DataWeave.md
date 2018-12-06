@@ -41,6 +41,12 @@ DWL
 ## Single Value Selector (.)
 When used on an object it will return the property of the object. When used on an array it will return the property value for each object in the array.
 
+## Functions/Lambdas
+
+    var myFunc= (x: String) ->  x
+
+    fun myFunc(x: String) = x
+
 ## Map
 
 $$ = key
