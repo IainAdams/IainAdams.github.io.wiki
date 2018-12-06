@@ -37,3 +37,19 @@ DWL
         attributes: payload.product.@
       }
     }
+
+## Single Value Selector (.)
+When used on an object it will return the property of the object. When used on an array it will return the property value for each object in the array.
+
+## Map
+
+$$ = key
+$ = value
+
+    payload map {
+    }
+
+or explicit params
+
+    payload map (object, index) -> {
+    }
